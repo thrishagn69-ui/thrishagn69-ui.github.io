@@ -1,0 +1,7 @@
+Item,Value
+Original rows,250
+Rows after outlier removal,228
+Missing values after imputation,0
+Fare outliers removed,22
+IQR lower bound,-16.67
+IQR upper bound,48.98
